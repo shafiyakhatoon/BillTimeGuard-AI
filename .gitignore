@@ -1,0 +1,30 @@
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+
+# Datasets and generated model files
+dataset/kaggle/
+dataset/processed/
+*.parquet
+*.npz
+*.joblib
+*.h5
+*.keras
+
+# IDE and system files
+.DS_Store
+.vscode/
+# Python cache
+__pycache__/
+*.pyc
+
+# Sensitive or generated project data
+reports/
+dataset/
+
+# Backup files
+*_backup.*
